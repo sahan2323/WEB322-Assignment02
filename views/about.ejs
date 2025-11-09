@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About</title>
+  <link rel="stylesheet" href="/css/main.css" />
+    <!-- Font Awesome for GitHub / LinkedIn / Email - took this from co-pilot took to make it more clean and organized for my portfolio -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+</head>
+<body class="min-h-screen bg-base-200">
+  <%- include('partials/navbar', {page: "/about"}) %>
+
+  <main class="container mx-auto p-6">
+    <div class="hero bg-base-100 rounded-box p-6 mb-6">
+      <div class="hero-content flex-col lg:flex-row">
+        <div>
+          <h1 class="text-4xl font-bold">About Me</h1>
+          <p class="py-2">A student studying programming and a sports enthusiast.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+      <div class="card bg-base-100 shadow">
+        <figure><img src="/images/me.jpg" alt="Me" /></figure>
+      </div>
+      <div class="prose">
+        <h3>Hey, I'm Sahan</h3>
+        <p>I'm currently studying Computer Programming and Analysis at Seneca College. I enjoy building web apps, learning backend and frontend frameworks, and playing sports in my free time. I'm working on practical projects for class assignments and improving my coding/testing skills.</p>
+        <ul>
+          <li>Courses: Server-side JavaScript, Databases, Web Development</li>
+          <li>Interests: Node.js, Express, Tailwind, Testing</li>
+          <li>Hobbies: Cricket, fitness</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+  <%- include('partials/footer') %>
+</body>
+</html>

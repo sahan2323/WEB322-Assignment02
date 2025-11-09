@@ -1,0 +1,4 @@
+@plugin "@tailwindcss/typography";
+@plugin "daisyui";
+@import "tailwindcss";
+

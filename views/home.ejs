@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Climate Solutions</title>
+  <link rel="stylesheet" href="/css/main.css" />
+    <!-- Font Awesome for GitHub / LinkedIn / Email - took this from co-pilot to make it more clean and organized for my portfolio -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+</head>
+<body class="min-h-screen bg-base-200">
+  <%- include('partials/navbar', {page: "/"}) %>
+
+  <main class="container mx-auto p-6">
+    <div class="hero min-h-[40vh] bg-base-100 rounded-box p-6 mb-6">
+      <div class="hero-content text-center">
+        <div class="max-w-2xl">
+          <h1 class="text-4xl font-bold">Climate Solutions</h1>
+          <p class="py-4">Explore climate-friendly projects from different sectors as industry, transportation, agriculture and more.</p>
+          <a href="/solutions/projects" class="btn btn-primary">View Projects</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- (Project 1) -->
+      <div class="card bg-base-100 shadow-xl">
+        <figure><img src="https://drawdown.org/sites/default/files/solutions/solution_farmlandrestoration01.jpg" alt="Abandoned Farmland Restoration" /></figure>
+        <div class="card-body">
+          <h2 class="card-title">Abandoned Farmland Restoration</h2>
+          <p>Restoration can bring degraded farmland back into productivity and sequester carbon in the process.</p>
+          <div class="card-actions justify-end">
+            <a href="/solutions/projects/1" class="btn btn-primary">Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- (Project 2) -->
+      <div class="card bg-base-100 shadow-xl">
+        <figure><img src="https://drawdown.org/sites/default/files/solutions2020/solution_alternativecement02.jpg" alt="Alternative Cement" /></figure>
+        <div class="card-body">
+          <h2 class="card-title">Alternative Cement</h2>
+          <p>Conventional cement production is a significant source of CO₂ — reformulation can reduce emissions.</p>
+          <div class="card-actions justify-end">
+            <a href="/solutions/projects/2" class="btn btn-primary">Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- (Project 3) -->
+      <div class="card bg-base-100 shadow-xl">
+        <figure><img src="https://drawdown.org/sites/default/files/solutions2020/solution_bicycle_infrastructure.jpg" alt="Bicycle Infrastructure" /></figure>
+        <div class="card-body">
+          <h2 class="card-title">Bicycle Infrastructure</h2>
+          <p>Infrastructure that supports cycling reduces reliance on fossil-fuel vehicles.</p>
+          <div class="card-actions justify-end">
+            <a href="/solutions/projects/3" class="btn btn-primary">Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <%- include('partials/footer') %>
+</body>
+</html>
